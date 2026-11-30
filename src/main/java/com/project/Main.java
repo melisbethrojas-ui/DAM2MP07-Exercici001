@@ -32,7 +32,7 @@ public class Main extends Application {
         stage.setMinWidth(WIDOW_WIDTH);
         stage.setMinHeight(WINDOW_HEIGHT);
         stage.show();
-        stage.setTitle("Formulario y Resultados");
+        stage.setTitle("Exercici001");
 
         // Add icon only if not Mac
         if (!System.getProperty("os.name").contains("Mac")) {
